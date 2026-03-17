@@ -1,0 +1,12 @@
+{
+  "vat_obesity_threshold_cm2": 100.0,
+  "hu_adipose_range": {
+    "min": -190,
+    "max": -30
+  },
+  "physiological_ranges": {
+    "vat_area": {"min": 0, "max": 1000},
+    "sat_area": {"min": 0, "max": 2000}
+  },
+  "note": "VAT area in cm². HU range for adipose tissue: -190 to -30 HU"
+}

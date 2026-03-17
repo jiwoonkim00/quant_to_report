@@ -1,0 +1,13 @@
+{
+  "risk_categories": [
+    {"max": 0.9, "category": "Normal", "description": "Normal IMT. Low cardiovascular risk."},
+    {"max": 1.5, "category": "Borderline", "description": "Borderline IMT. Moderate cardiovascular risk."},
+    {"max": 999, "category": "Abnormal", "description": "Abnormal IMT. High cardiovascular risk or plaque present."}
+  ],
+  "physiological_range": {
+    "min": 0.3,
+    "max": 3.0
+  },
+  "unit": "mm",
+  "note": "Values > 3.0 mm assumed to be in μm×10 — divide by 1000"
+}

@@ -1,0 +1,13 @@
+{
+  "insurance_threshold_ml": 30.0,
+  "volume_formula": "pi/6 * length * height * width",
+  "volume_tolerance_percent": 5.0,
+  "physiological_ranges": {
+    "volume": {"min": 5.0, "max": 300.0},
+    "length": {"min": 1.0, "max": 10.0},
+    "height": {"min": 1.0, "max": 10.0},
+    "width": {"min": 1.0, "max": 10.0},
+    "psa": {"min": 0.0, "max": 100.0}
+  },
+  "note": "Volume in mL, dimensions in cm"
+}

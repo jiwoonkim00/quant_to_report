@@ -1,0 +1,16 @@
+{
+  "risk_categories": [
+    {"min": 0, "max": 0, "category": "None", "level": 0, "description": "No identifiable plaque. Very low risk."},
+    {"min": 1, "max": 99, "category": "Minimal", "level": 1, "description": "Minimal plaque. Mild coronary artery disease."},
+    {"min": 100, "max": 399, "category": "Moderate", "level": 2, "description": "Moderate plaque. Moderate coronary artery disease."},
+    {"min": 400, "max": 999999, "category": "Extensive", "level": 3, "description": "Extensive plaque. High risk of major cardiac event."}
+  ],
+  "required_vessels": ["LAD", "LCX", "RCA"],
+  "physiological_ranges": {
+    "total_score": {"min": 0, "max": 10000},
+    "LAD": {"min": 0, "max": 5000},
+    "LCX": {"min": 0, "max": 5000},
+    "RCA": {"min": 0, "max": 5000}
+  },
+  "sum_tolerance": 1.0
+}
